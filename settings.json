@@ -1,0 +1,33 @@
+{
+  "theme": "Harbor",
+  "models": {
+    "narrative_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "summarization_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "structuring_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "image_model": "black-forest-labs/FLUX.1-schnell",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "max_tokens": 1800,
+    "streaming": false,
+    "retry_attempts": 2
+  },
+  "playground": {
+    "text_models": [
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "openai/gpt-oss-120b"
+    ],
+    "image_models": [
+      "black-forest-labs/FLUX.1-schnell",
+      "RunDiffusion/Juggernaut-pro-flux",
+      "Rundiffusion/Juggernaut-Lightning-Flux",
+      "xai/grok-imagine-image-pro",
+      "ByteDance-Seed/Seedream-4.0",
+      "Qwen/Qwen-Image-2.0-Pro"
+    ],
+    "default_text_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+    "default_image_model": "black-forest-labs/FLUX.1-schnell",
+    "text_prompt_template": "You are testing a text model inside Narrative Studio's playground.\n\nRespond directly to the user's test input. If they ask for creative prose, write in a polished fiction style. If they ask for analysis, be clear and concise.",
+    "image_prompt_template": "Create a photorealistic cinematic still from this playground request. The image should look like a frame from a live-action movie with real human actors, believable faces, natural skin texture, realistic bodies, practical wardrobe, real-world lighting, and lens/camera detail. Avoid illustration, anime, painting, 3D render, plastic skin, doll-like faces, fantasy concept art, and overly stylized digital art.\n\nRequest:\n{input}"
+  }
+}
